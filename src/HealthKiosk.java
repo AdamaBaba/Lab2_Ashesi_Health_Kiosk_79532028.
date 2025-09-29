@@ -2,7 +2,6 @@
 // Ashesi health Kiosk
 // 29/09/2025
 
-import java.util.Locale;
 import java.util.Scanner;
 public class HealthKiosk {
     public static void main(String[] args) {
